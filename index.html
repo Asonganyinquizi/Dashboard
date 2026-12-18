@@ -1,0 +1,248 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>DigitalHub Dashboard</title>
+    <link rel="stylesheet" href="css/style.css">
+    <script src="https://cdn.jsdelivr.net/npm/chart.js"></script>
+</head>
+
+<body>
+    <div class="dashboard-container">
+        <!-- Sidebar -->
+        <aside class="sidebar">
+            <div class="logo-section nav-bar">
+                <img src="image/Sketch_Logo.png" alt="">
+                <div class="dropdown">
+                    <select name="" id="">
+                        <option value="">Advisory</option>
+                        <option value="">Advisory</option>
+                        <option value="">Advisory</option>
+                    </select>
+                </div>
+                <ul class="menu">
+                    <li class="menu-item active"><img src="image/Ellipse 23.png" alt=""><a href="#">Dashboard</a></li>
+                    <li class="menu-item"><img src="image/Group (4).png" alt=""><a href="#">Mentees</a></li>
+                    <li class="menu-item"><img src="image/Group (7).png" alt=""><a href="#">Tasks</a></li>
+                    <li class="menu-item"><img src="image/Group (6).png" alt=""><a href="#">Meetings</a></li>
+                    <li class="menu-item"><img src="image/Group (5).png" alt=""><a href="#">Chats</a></li>
+                    <li class="menu-item"><img src="image/Group (4).png" alt=""><a href="#">Group Chats</a></li>
+                    <li class="menu-item"><img src="image/Group (4).png" alt=""><a href="#">Community</a></li>
+                    <li class="menu-item"><img src="image/Group (4).png" alt=""><a href="#">Blogs</a></li>
+                    <li class="menu-item"><img src="image/Group (4).png" alt=""><a href="#">FAQs</a></li>
+                    <li class="menu-item"><img src="image/Group (4).png" alt=""><a href="#">Profile</a></li>
+                </ul>
+            </div>
+
+            <div class="sidebar-footer">
+                <li class="menu-item"><img src="image/Group1.png" alt=""><a href="#">Log out</a></li>
+                <li class="menu-item btn-suport"><img src="image/support.png" alt=""><a href="#">Contact Support</a>
+                </li>
+                <li class="menu-item"><img src="image/question-mark-circle.png" alt=""><a href="#">Need Help?</a></li>
+            </div>
+        </aside>
+
+        <!-- Main Content -->
+        <div class="right-section main-content">
+            <!-- Header -->
+            <header class="header">
+                <input type="text" placeholder="Seach in dashbord">
+                <div class="profile-dropdown">
+                    <div><img src="image/Group.png" alt=""></div>
+                    <select name="" id="">
+                        <option value="">Lilyan DelaCruz</option>
+                        <option value=""><a href="#">Profile</a> </option>
+                        <option value=""><a href="#">Log Out</a> </option>
+                    </select>
+                </div>
+            </header>
+            <div class="welcome">
+                <h1>Good Evening, <span class="user-name">Lilyan DelaCruz</span></h1>
+            </div>
+
+            <div class="content">
+                <div class="left-content">
+                    <!-- Stats Section -->
+                    <div class="stats-section">
+                        <div class="stat-item">
+                            <img src="image/Frame 12.png" alt="">
+                            <p>Total Mentees</p>
+                            <p class="number">16</p>
+                        </div>
+                        <div class="stat-item">
+                            <img src="image/Frame 12 (1).png" alt="">
+                            <p>Total Blog Posts</p>
+                            <p class="number">16</p>
+                        </div>
+                        <div class="stat-item">
+                            <img src="image/Frame 12 (3).png" alt="">
+                            <p>Meetings Held</p>
+                            <p class="number">08</p>
+                        </div>
+                        <div class="stat-item">
+                            <img src="image/Frame 12 (4).png" alt="">
+                            <p>FAQs Answered</p>
+                            <p class="number">02</p>
+                        </div>
+                    </div>
+                    <!-- Community and Blog Engagements-->
+                    <div class="left-chart">
+                        <div style="width: 100%; margin: auto;">
+                            <canvas id="lineChart"></canvas>
+                        </div>
+                    </div>
+
+                    <!-- Recent FAQS Request -->
+                    <div class="left-request">
+                        <div class="left-request-title">
+                            <h2>Recent FAQs Requests <span>(03)</span></h2>
+                            <button>See All</button>
+                        </div>
+
+                        <div class="left-text-content">
+                            <div class="left-text1">
+                                <div class="left-text2">
+                                    <img src="/image/image 290.png" alt="">
+                                    <div>
+                                        <h3>Mark Bismack Arts</h3>
+                                        <p>“How can I apply for your other mentorship programs?”</p>
+                                    </div>
+                                </div>
+                                <p>Details</p>
+                            </div>
+                            <div class="left-text1">
+                                <div class="left-text2">
+                                    <img src="/image/image 290.png" alt="">
+                                    <div>
+                                        <h3>Mark Bismack Arts</h3>
+                                        <p>“How can I apply for your other mentorship programs?”</p>
+                                    </div>
+                                </div>
+                                <p>Details</p>
+                            </div>
+                            <div class="left-text1">
+                                <div class="left-text2">
+                                    <img src="/image/image 290.png" alt="">
+                                    <div>
+                                        <h3>Mark Bismack Arts</h3>
+                                        <p>“How can I apply for your other mentorship programs?”</p>
+                                    </div>
+                                </div>
+                                <p>Details</p>
+                            </div>
+                            <div class="left-text1">
+                                <div class="left-text2">
+                                    <img src="/image/image 290.png" alt="">
+                                    <div>
+                                        <h3>Mark Bismack Arts</h3>
+                                        <p>“How can I apply for your other mentorship programs?”</p>
+                                    </div>
+                                </div>
+                                <p>Details</p>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- RIGHT SECTION OF THE PAGE (UPCOMING CHAT) -->
+                <div class="right-content">
+                    <!-- Upcoming Meeting Section -->
+                    <div class="upcoming-meeting">
+                        <h2>Upcoming Meeting</h2>
+                        <div class="upcoming-meeting-text">
+                            <div class="upcoming-text">
+                                <p>Daily Meeting</p>
+                                <p>Time: 7:00 PM to 7:30 PM</p>
+                                <p>Medium: Google Meet</p>
+                            </div>
+                            <div class="meeting-actions">
+                                <button class="btn cancel">View in calendar</button>
+                                <div>
+                                    <p>Cancel</p>
+                                    <p>Edit</p>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                    <!-- Activity Summary -->
+                    <div class="activity-summary">
+                        <h2>Activity Summary</h2>
+                        <!-- Placeholder for chart -->
+                        <div class="right-chat">
+                            <div style="width: 70%; margin: auto;">
+                                <canvas id="doughnutChart"></canvas>
+                            </div>
+                        </div>
+
+                    </div>
+                    <!-- Recent Mentee Request -->
+                    <div class="right-request">
+                        <div class="right-request-title">
+                            <h2>Recent FAQs Requests <span>(04)</span></h2>
+                            <button>See All</button>
+                        </div>
+
+                        <div class="right-text-content">
+                            <div class="right-text1">
+                                <div class="right-text2">
+                                    <img src="/image/image 290.png" alt="">
+                                    <div>
+                                        <h3>Mark Bismack Arts</h3>
+                                        <p>“How can I apply for your other mentorship programs?”</p>
+                                    </div>
+                                </div>
+                                <div class="detail">
+                                    <p>Details</p>
+                                </div>
+                            </div>
+                            <div class="right-text1">
+                                <div class="right-text2">
+                                    <img src="/image/image 290.png" alt="">
+                                    <div>
+                                        <h3>Mark Bismack Arts</h3>
+                                        <p>“How can I apply for your other mentorship programs?”</p>
+                                    </div>
+                                </div>
+                                <div class="detail">
+                                    <p>Details</p>
+                                </div>
+                            </div>
+                            <div class="right-text1">
+                                <div class="right-text2">
+                                    <img src="/image/image 290.png" alt="">
+                                    <div>
+                                        <h3>Mark Bismack Arts</h3>
+                                        <p>“How can I apply for your other mentorship programs?”</p>
+                                    </div>
+                                </div>
+                                <div class="detail">
+                                    <p>Details</p>
+                                </div>
+                            </div>
+                            <div class="right-text1">
+                                <div class="right-text2">
+                                    <img src="/image/image 290.png" alt="">
+                                    <div>
+                                        <h3>Mark Bismack Arts</h3>
+                                        <p>“How can I apply for your other mentorship programs?”</p>
+                                    </div>
+                                </div>
+                                <div class="detail">
+                                    <p>Details</p>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </div>
+
+
+
+    <script src="js/script.js"></script>
+</body>
+
+</html>
